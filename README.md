@@ -1,13 +1,26 @@
-![youssefzlj · Développement de jeux](assets/banniere.png)
+<div align="center">
+  <img src="assets/banniere.png" width="510" alt="Salut, moi c’est youssefzlj">
+  <p><em>Développement de jeux · Prototypage · Création 3D</em></p>
+</div>
 
-Je développe des prototypes de jeux et des outils pour les faire évoluer. J’aime partir d’une idée simple, la rendre jouable, puis l’améliorer à partir de tests en jeu.
+## À propos
 
-## Mes outils
+Je transforme mes idées de jeu en prototypes jouables. J’aime travailler sur ce que le joueur ressent dès les premières minutes, du mouvement du personnage à la lisibilité de l’interface.
 
-| Technologie | Mon usage |
-| --- | --- |
-| **Unity · C#** | Programmer le gameplay, les interactions, les interfaces et la sauvegarde. |
-| **Universal Render Pipeline** | Travailler l’éclairage, les matériaux et les performances en 3D. |
-| **Blender** | Préparer les modèles et les animations à intégrer dans Unity. |
-| **Python** | Automatiser la préparation des assets et les opérations répétitives. |
-| **Git · GitHub** | Versionner les projets et garder des points de reprise. |
+- **Gameplay** · Déplacements, combat, dialogues et progression.
+- **Création 3D** · Modèles, animations et intégration dans Unity.
+- **Ma façon de travailler** · Prototyper, tester en jeu, puis ajuster.
+
+## Technos et outils
+
+<p>
+  <img src="assets/unity.png" height="31" alt="Unity">
+  <img src="assets/csharp.png" height="31" alt="C#">
+  <img src="assets/urp.png" height="31" alt="Universal Render Pipeline">
+  <img src="assets/blender.png" height="31" alt="Blender">
+  <img src="assets/python.png" height="31" alt="Python">
+  <img src="assets/git.png" height="31" alt="Git">
+  <img src="assets/github.png" height="31" alt="GitHub">
+</p>
+
+Unity et C# pour le jeu, URP pour le rendu, Blender pour la 3D, Python pour l’automatisation et Git pour suivre les versions.
