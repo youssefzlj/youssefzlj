@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banniere.png" width="510" alt="Salut moi c'est Youssef">
+  <img src="assets/salut-youssef.png" width="510" alt="Salut moi c'est Youssef">
   <p><em>Développement de jeux · Prototypage · Création 3D</em></p>
 </div>
 
