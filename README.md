@@ -8,7 +8,7 @@
 Je transforme mes idées de jeu en prototypes jouables. J’aime travailler sur ce que le joueur ressent dès les premières minutes, du mouvement du personnage à la lisibilité de l’interface.
 
 - **Gameplay** · Déplacements, combat, dialogues et progression.
-- **Création 3D** · Modèles, animations et intégration dans Unity.
+- **Création 3D** · Modèles, animations et intégration dans un moteur de jeu.
 - **Ma façon de travailler** · Prototyper, tester en jeu, puis ajuster.
 
 ## Technos et outils
@@ -29,14 +29,6 @@ Je transforme mes idées de jeu en prototypes jouables. J’aime travailler sur 
   <img src="assets/bash.png" height="29" alt="Bash">
 </p>
 
-### Jeu et création 3D
-
-<p>
-  <img src="assets/unity.png" height="29" alt="Unity">
-  <img src="assets/urp.png" height="29" alt="URP">
-  <img src="assets/blender.png" height="29" alt="Blender">
-</p>
-
 ### Versionnement
 
 <p>
@@ -45,10 +37,13 @@ Je transforme mes idées de jeu en prototypes jouables. J’aime travailler sur 
   <img src="assets/gitlab.png" height="29" alt="GitLab">
 </p>
 
-### Productivité et IA
+### Outils, productivité et IA
 
 <p>
+  <img src="assets/blender.png" height="29" alt="Blender">
   <img src="assets/ia.png" height="29" alt="IA">
   <img src="assets/google-workspace.png" height="29" alt="Google Workspace">
   <img src="assets/microsoft-office.png" height="29" alt="Microsoft Office">
 </p>
+
+J’utilise aussi **VS Code** pour écrire et parcourir mon code.
