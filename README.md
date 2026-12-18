@@ -40,6 +40,7 @@ Je transforme mes idées de jeu en prototypes jouables. J’aime travailler sur 
 ### Outils, productivité et IA
 
 <p>
+  <img src="assets/vscode.png" height="29" alt="VS Code">
   <img src="assets/blender.png" height="29" alt="Blender">
   <img src="assets/ia.png" height="29" alt="IA">
   <img src="assets/google-workspace.png" height="29" alt="Google Workspace">
